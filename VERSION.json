@@ -1,0 +1,97 @@
+{
+  "pack_version": "0.2-private-draft",
+  "source_repo": "lavievn/IdleGame",
+  "source_commit": "66b25416c89e314eb9aa0517aba528a7bdfc1ce3",
+  "source_pr": 497,
+  "prior_gdd_pr": 438,
+  "source_status": "R16 reference; approved rules distinct from CONSOLIDATED_DRAFT and PROVISIONAL content",
+  "runtime_build_audit": "R16 milestone report only; 2.5D/R5.8 NOT_VERIFIED",
+  "distribution_status": "PRIVATE_OWNER_REVIEW_REQUIRED",
+  "sources": [
+    {
+      "path": "Source/R16/Docs/design/GDD_DIRECTION_2026-11-29.md",
+      "source_path": "Docs/design/GDD_DIRECTION_2026-11-29.md",
+      "blob_sha": "e69b28f3addaa4e0adff4880663f14cc6f4973e2",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/GDD_DIRECTION_2026-11-29.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R02_LEGACY_RECONCILIATION_2026-12-05.md",
+      "source_path": "Docs/design/R02_LEGACY_RECONCILIATION_2026-12-05.md",
+      "blob_sha": "1c1d4c1f1f2fbc7687d96bd2d2fec62a625208ea",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R02_LEGACY_RECONCILIATION_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R06A_CULTIVATION_COMBAT_SAVE_SPEC_2026-12-05.md",
+      "source_path": "Docs/design/R06A_CULTIVATION_COMBAT_SAVE_SPEC_2026-12-05.md",
+      "blob_sha": "dfc7eca81eb8482c27310bbae5e318d09172e854",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R06A_CULTIVATION_COMBAT_SAVE_SPEC_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R06B_WORLD_CLOCK_ENCOUNTER_KARMA_NPC_SPEC_2026-12-05.md",
+      "source_path": "Docs/design/R06B_WORLD_CLOCK_ENCOUNTER_KARMA_NPC_SPEC_2026-12-05.md",
+      "blob_sha": "a63a500c832aa13d931ffcd411ad1bd7323fc730",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R06B_WORLD_CLOCK_ENCOUNTER_KARMA_NPC_SPEC_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R06C_ECONOMY_CRAFTING_ARTIFACT_REALM_SPEC_2026-12-05.md",
+      "source_path": "Docs/design/R06C_ECONOMY_CRAFTING_ARTIFACT_REALM_SPEC_2026-12-05.md",
+      "blob_sha": "62cfcad92327d37b7fb9b4d2c42b907f6583c9c6",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R06C_ECONOMY_CRAFTING_ARTIFACT_REALM_SPEC_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R06D_VERTICAL_SLICE_SCENARIO_CONTENT_2026-12-05.md",
+      "source_path": "Docs/design/R06D_VERTICAL_SLICE_SCENARIO_CONTENT_2026-12-05.md",
+      "blob_sha": "eb2a70f4ad2512261b7a924f5bc26f0c5fe1eb21",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R06D_VERTICAL_SLICE_SCENARIO_CONTENT_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R07_ART_BIBLE_AND_UI_STANDARDS_2026-12-05.md",
+      "source_path": "Docs/design/R07_ART_BIBLE_AND_UI_STANDARDS_2026-12-05.md",
+      "blob_sha": "8051f9fbd6e798373e1668e13b3f8ad6e4b59ad8",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R07_ART_BIBLE_AND_UI_STANDARDS_2026-12-05.md"
+    },
+    {
+      "path": "Source/R16/Docs/design/R09_UI_FLOW_SPEC.md",
+      "source_path": "Docs/design/R09_UI_FLOW_SPEC.md",
+      "blob_sha": "15779df1549716191bfeb4a75c10bbc3351c63cd",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/design/R09_UI_FLOW_SPEC.md"
+    },
+    {
+      "path": "Source/R16/Docs/r16/R16_MILESTONE_DELIVERY_REPORT.md",
+      "source_path": "Docs/r16/R16_MILESTONE_DELIVERY_REPORT.md",
+      "blob_sha": "38f5a5477266a2fb23b744c2b80ee292677e8ec1",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/r16/R16_MILESTONE_DELIVERY_REPORT.md"
+    },
+    {
+      "path": "Source/R16/Docs/r16/R16_D6_MERIDIAN_DANTIAN_CANONICAL_SPEC.md",
+      "source_path": "Docs/r16/R16_D6_MERIDIAN_DANTIAN_CANONICAL_SPEC.md",
+      "blob_sha": "bdcee1df5fa8148e3e1ee1294572c74c2ce1ee79",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/r16/R16_D6_MERIDIAN_DANTIAN_CANONICAL_SPEC.md"
+    },
+    {
+      "path": "Source/R16/Docs/r16/R16_D6_SPIRIT_BEAST_CANONICAL_SPEC.md",
+      "source_path": "Docs/r16/R16_D6_SPIRIT_BEAST_CANONICAL_SPEC.md",
+      "blob_sha": "8690e495077ad57e46ecf2078c890ab41a687c56",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/r16/R16_D6_SPIRIT_BEAST_CANONICAL_SPEC.md"
+    },
+    {
+      "path": "Source/R16/Assets/Resources/WorldMapCatalog.txt",
+      "source_path": "Assets/Resources/WorldMapCatalog.txt",
+      "blob_sha": "20f101d7cd533c17079b77a44fa11c0ae1cd1006",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Assets/Resources/WorldMapCatalog.txt"
+    },
+    {
+      "path": "Source/R16/Assets/Resources/WorldMapCountries.txt",
+      "source_path": "Assets/Resources/WorldMapCountries.txt",
+      "blob_sha": "185cda38be142405010c4e0a3d03d913760491d4",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Assets/Resources/WorldMapCountries.txt"
+    },
+    {
+      "path": "Source/R16/Docs/Governance/STORY_RELEVANT_DECISIONS.md",
+      "source_path": "Docs/Governance/10_DECISION_LOG.md",
+      "blob_sha": "fec77eefe9a4f1ac4e969f2feb28865225044259",
+      "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/Governance/10_DECISION_LOG.md",
+      "excerpt": true
+    }
+  ]
+}

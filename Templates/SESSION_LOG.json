@@ -1,0 +1,36 @@
+{
+  "session_id": null,
+  "mode": "B",
+  "player_type": "human",
+  "consent_to_share": false,
+  "model": null,
+  "pack_version": "0.2-private-draft",
+  "scenario_id": null,
+  "scenario_revision": null,
+  "seed": null,
+  "runtime_audit": "R5.8_NOT_VERIFIED",
+  "replay_guarantee": "improvised",
+  "turns": [],
+  "turn_schema": {
+    "turn": null,
+    "world_time": null,
+    "node": null,
+    "event_id": null,
+    "state_before": {},
+    "choices_shown": [],
+    "player_input": null,
+    "outcome_observed": null,
+    "state_after": {},
+    "feedback_verbatim": null,
+    "canon_refs": [],
+    "corrections": []
+  },
+  "milestones": {
+    "first_combat_turn": null,
+    "first_idle_turn": null,
+    "first_spell_turn": null
+  },
+  "checkpoint_player_visible": {},
+  "unresolved": [],
+  "analysis_separate": true
+}
