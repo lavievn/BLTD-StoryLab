@@ -10,3 +10,6 @@ Nhịp độ, độ tự do, giới hạn dữ liệu; sai lệch GDD (mã + PAS
 
 ## Checkpoint không spoiler
 Vị trí, hành trang, tiến độ, trạng thái, pending và đầu mối đã biết.
+
+## Gửi công khai (tùy chọn)
+Tuân AI/SUBMISSION_GUIDE.md; chỉ chia sẻ dữ liệu đã lọc, được người chơi xác nhận. Không kèm hồ sơ ẩn hay dữ liệu ngoài phiên. Ghi pack commit nếu xác minh được và mức đầy đủ của log.

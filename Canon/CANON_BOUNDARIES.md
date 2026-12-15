@@ -5,4 +5,4 @@
 - Nội dung R06D và mẫu Slice có thể provisional; không sao chép mặc định ở mode B. Không đọc phiên chơi cũ trước khi tạo kịch bản mới.
 - Mọi sai lệch có chủ đích phải tách nhánh nghiên cứu, gắn mã điều khoản và giải thích ngoài giao diện người chơi.
 - Chỉ Owner quyết định nhập canon. Không ghi ngược IdleGame, không merge code, không tự mở rộng runtime.
-- Thư mục Source là bản tham chiếu nội bộ, có thể chứa spoiler và liên kết chưa được sao chép. Không phổ biến cả kho ra ngoài. Chỉ xuất bản bản trích đã kiểm duyệt và có phiên bản.
+- Thư mục Source là bản tham chiếu hiện được Owner cho phép công khai, có thể chứa spoiler và liên kết gốc không truy cập được. Không mặc định quyền này áp dụng cho tài liệu mới từ IdleGame. Dữ liệu chưa khám phá không hiện cho người chơi.

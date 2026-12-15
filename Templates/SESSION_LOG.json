@@ -4,7 +4,7 @@
   "player_type": "human",
   "consent_to_share": false,
   "model": null,
-  "pack_version": "0.2-private-draft",
+  "pack_version": "0.3-public-playtest",
   "scenario_id": null,
   "scenario_revision": null,
   "seed": null,
@@ -32,5 +32,9 @@
   },
   "checkpoint_player_visible": {},
   "unresolved": [],
-  "analysis_separate": true
+  "analysis_separate": true,
+  "pack_commit": null,
+  "public_submission_consent": false,
+  "submission_issue_url": null,
+  "log_completeness": "unknown"
 }

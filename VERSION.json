@@ -1,12 +1,12 @@
 {
-  "pack_version": "0.2-private-draft",
+  "pack_version": "0.3-public-playtest",
   "source_repo": "lavievn/IdleGame",
   "source_commit": "66b25416c89e314eb9aa0517aba528a7bdfc1ce3",
   "source_pr": 497,
   "prior_gdd_pr": 438,
   "source_status": "R16 reference; approved rules distinct from CONSOLIDATED_DRAFT and PROVISIONAL content",
   "runtime_build_audit": "R16 milestone report only; 2.5D/R5.8 NOT_VERIFIED",
-  "distribution_status": "PRIVATE_OWNER_REVIEW_REQUIRED",
+  "distribution_status": "PUBLIC_OWNER_ENABLED",
   "sources": [
     {
       "path": "Source/R16/Docs/design/GDD_DIRECTION_2026-11-29.md",
@@ -93,5 +93,7 @@
       "source_url": "https://github.com/lavievn/IdleGame/blob/66b25416c89e314eb9aa0517aba528a7bdfc1ce3/Docs/Governance/10_DECISION_LOG.md",
       "excerpt": true
     }
-  ]
+  ],
+  "submission_channel": "GitHub Issues; public; explicit consent; no direct write access",
+  "publication_note": "Owner enabled public visibility 2026-12-15. R16 source unchanged; R5.8 runtime not audited."
 }

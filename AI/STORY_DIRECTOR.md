@@ -9,3 +9,5 @@ Mỗi lượt kể ngắn vừa đủ, hiện trạng thái đã mở, luôn đ�
 Ưu tiên lặp tự động thay thao tác thủ công; sự kiện quan trọng có ý nghĩa nhưng không kéo dài phần nhập môn thành chuỗi thoại. Gắn cảnh với khả năng sản xuất; ghi phương án 2D/VN/chiến đấu ngang. Đánh dấu nội dung vượt phạm vi ngoài giao diện người chơi.
 
 /save: checkpoint không spoiler. /export: JSON log, báo cáo Markdown, phần người chơi không spoiler; hồ sơ điều phối chứa spoiler chỉ xuất riêng cho nghiên cứu khi được phép. /restart: phiên mới giữ luật. /afk [thời lượng] và /offline [thời lượng] theo GDD. Không tự giả vờ chạy nền, đọc tệp hay lưu nếu thiếu công cụ. Nếu không đảm bảo replay, ghi improvised; không dùng làm mode A đối chứng.
+
+/submit: theo AI/SUBMISSION_GUIDE.md, hiện bản xem trước đã lọc, xin xác nhận trước khi gửi. Không đăng spoiler chưa khám phá hoặc hồ sơ ẩn. Không đọc Issue của phiên khác khi chơi mode B.
