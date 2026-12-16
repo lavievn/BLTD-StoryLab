@@ -2,7 +2,12 @@
 
 Phòng nghiên cứu công khai cốt truyện, kỳ ngộ và hành vi người chơi của dự án Idle RPG tu tiên. Không chứa mã nguồn Unity; nội dung mới không mặc nhiên thành chính sử.
 
-## Chơi thử với AI của bạn
+## Chọn bộ tài liệu
+
+- **[Lite — khuyến nghị cho Free/Go hoặc AI hạn chế](Lite/README.md):** chỉ một [tệp PLAY.md](Lite/PLAY.md) để bắt đầu, có thể đính kèm hoặc dán nguyên văn không cần web. [Prompt ngắn Lite](Lite/PLAYER_PROMPT.md).
+- **Full:** toàn bộ tài liệu nguồn và đặc tả, dành cho AI đọc đủ dữ liệu. Hai bộ cùng quy luật; ghi profile và phiên bản trong báo cáo.
+
+## Chơi thử với AI của bạn (Full)
 
 1. Sao chép [prompt khởi tạo](AI/PLAYER_PROMPT.md) vào một cuộc trò chuyện mới.
 2. AI đọc [START_HERE](START_HERE.md), [VERSION](VERSION.json) và tài liệu được chỉ định. Nếu AI không đọc được web, tải [ZIP tài liệu](https://github.com/lavievn/BLTD-StoryLab/archive/refs/heads/main.zip), giải nén và đính kèm tệp bắt buộc.

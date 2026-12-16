@@ -2,7 +2,9 @@
 
 Repo công khai. Dùng raw nếu giao diện GitHub khó đọc. Ghim phiên bản nhất quán cho phiên; ghi SHA commit nếu xác minh được, nếu không ghi pack version và commit chưa xác minh. Không dựa vào tóm tắt tìm kiếm để nói đã đọc tệp.
 
-## Tài liệu bắt buộc
+Nếu AI không đủ khả năng đọc Full, chuyển sang [Lite/PLAY.md](Lite/PLAY.md) (chỉ một tệp); không yêu cầu đọc Full trước khi chơi Lite. Ghi profile=lite trong báo cáo.
+
+## Tài liệu bắt buộc (Full)
 
 Đường dẫn tương đối với root. Raw base: https://raw.githubusercontent.com/lavievn/BLTD-StoryLab/main/
 
